@@ -1,6 +1,6 @@
 {
-  "version": "5a08b8de8dc40b4e",
-  "totalBytes": 7016555,
+  "version": "270ea2f36c095b54",
+  "totalBytes": 7020935,
   "files": [
     {
       "path": "./assets/arctic-distant-buildings.3ba0e278320d3602.webp",
@@ -331,12 +331,12 @@
       "bytes": 6868
     },
     {
-      "path": "./assets/rescue.85ec7cbf4b14854d.js",
-      "bytes": 21479
+      "path": "./assets/rescue.c5c38774b2a1c630.js",
+      "bytes": 24441
     },
     {
       "path": "./index.html",
-      "bytes": 3741
+      "bytes": 5159
     },
     {
       "path": "./release.json",
